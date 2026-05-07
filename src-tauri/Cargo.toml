@@ -1,0 +1,19 @@
+[package]
+name = "key-echoes"
+version = "0.1.0"
+description = "Keyboard-reactive sound and visual echoes."
+authors = ["Key Echoes"]
+edition = "2021"
+
+[lib]
+name = "key_echoes_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.5.3", features = [] }
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2.9.3", features = ["tray-icon"] }
+rdev = "0.5"

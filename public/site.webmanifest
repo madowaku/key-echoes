@@ -1,0 +1,20 @@
+{
+  "name": "Key Echoes",
+  "short_name": "Key Echoes",
+  "description": "Every keystroke leaves an echo.",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/key-echoes-icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#071016",
+  "background_color": "#07090d",
+  "display": "standalone"
+}
